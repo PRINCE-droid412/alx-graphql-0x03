@@ -1,3 +1,14 @@
+## Error Test Component
+
+A component called `ErrorProneComponent` was created to intentionally throw an error and test the ErrorBoundary.
+
+```tsx
+const ErrorProneComponent: React.FC = () => {
+  throw new Error('This is a test error!');
+};
+
+
+
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/pages/api-reference/create-next-app).
 
 ## Getting Started
